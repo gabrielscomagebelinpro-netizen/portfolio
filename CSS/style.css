@@ -1,3 +1,6 @@
+* {
+    font-family: Arial, sans-serif;
+}
 /* Style de base pour la navbar */
 nav {
     display: flex; /* Utilisation de Flexbox pour organiser les éléments horizontalement */
@@ -9,7 +12,6 @@ nav {
     padding: 20px; /* Ajoute un espace intérieur de 20px */
     font-size: 20px; /* Définit la taille de police à 20px */
     border-radius: 10px; /* Arrondi les bords de la navbar */
-    font-family: "Roboto", sans-serif; /* Définit la police d’écriture */
     gap: 15px; /* Espace entre les éléments de la navbar */
     flex-wrap: wrap; /* Permet aux éléments de passer sur plusieurs lignes si l’espace est insuffisant */
     --body-background-color: ;
@@ -25,7 +27,7 @@ nav a {
     box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3); /* Ajoute une ombre */
     margin: 5px 10px; /* Ajoute une marge extérieure autour du lien */
     transition: transform 0.3s ease; /* Animation fluide lors du zoom */
-    background-color: #e8ffeb; /* Définit une couleur de fond */
+    background-color: #F6F2FF /* Définit une couleur de fond */
 }
 
 /* Style pour les images (comme l'avatar) */
@@ -48,7 +50,7 @@ nav img:hover {
 }
 
 body {
-    background-image: url("top-view-monochromatic-pattern.jpg");
+    background-color: #F6F2FF;
     background-size: cover; /* L'image couvre toute la page sans déformation */
     background-position: center; /* Centre l'image */
     background-repeat: no-repeat; /* Empêche la répétition */
@@ -60,7 +62,6 @@ body {
 article a {
     color: black; /* Définit la couleur du texte en noir */
     text-decoration: none; /* Supprime le soulignement */
-    font-family: 'Roboto Condensed', sans-serif; /* Définit la police */
 }
 
 /* Effet au survol des liens dans les articles */
@@ -72,7 +73,6 @@ article a:hover {
 /* Style des paragraphes dans les articles */
 article p {
     color: black; /* Définit la couleur du texte en noir */
-    font-family: 'Roboto Condensed', sans-serif; /* Définit la police */
     text-align: justify; /* Justifie le texte */
     text-indent: 50px; /* Ajoute un alinéa de 50px sur la première ligne */
     font-size: 20px;
@@ -96,14 +96,15 @@ article p {
     align-items: center; /* Centre les éléments horizontalement */
     text-align: center; /* Centre le texte */
     padding: 20px; /* Ajoute un espacement intérieur */
-    font-size: 20px; /* Définit la taille de police */ /* Ajoute une ombre */
+    font-size: 20px; /* Définit la taille de police */
     width: 43%; /* Définit la largeur à 43% du parent */
-    background: rgba( 246, 243, 243, 0.45 );
-    box-shadow: 0 8px 32px 0 rgba( 31, 38, 135, 0.37 );
-    backdrop-filter: blur( 4px );
-    -webkit-backdrop-filter: blur( 4px );
+    background: rgba(246, 243, 243, 0.45);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
     border-radius: 10px;
-    border: 1px solid rgba( 255, 255, 255, 0.18 );
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    height: 540px; /* Fixe la hauteur à 540px pour correspondre à projet2 */
 }
 
 /* Style des images du premier projet */
@@ -138,11 +139,15 @@ article p {
     padding: 20px; /* Ajoute un espacement intérieur */
     font-size: 20px; /* Définit la taille de police */
     border-radius: 10px; /* Arrondi les bords */
-    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3); /* Ajoute une ombre */
     width: 43%; /* Définit la largeur à 50% du parent */
     transition: transform 0.3s ease;
     height: 540px; /* Limite la hauteur du projet 2 */
     margin-right: -10px;
+    background: rgba(246, 243, 243, 0.45);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
 }
 
 /* Conteneur pour les images du projet 2 */
@@ -157,13 +162,11 @@ article p {
 }
 
 /* Zoom au survol des images des projets */
-
 .projet2 img:hover {
     transform: scale(1.03); /* Zoom léger (110%) */
 }
 
 /* Effet de survol sur le projet 2 */
-
 .projet2:hover {
     box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.8); /* Accentue l'ombre */
     transition: box-shadow 0.3s ease;
@@ -180,11 +183,15 @@ article p {
     padding: 20px;
     font-size: 20px;
     border-radius: 10px;
-    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
     width: 90%;
     transition: transform 0.3s ease;
     margin-bottom: 25px;
     margin-left: 55px;
+    background: rgba(246, 243, 243, 0.45);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
 }
 
 /* Conteneur pour les images du projet 3 */
@@ -199,7 +206,7 @@ article p {
 /* Style des images du projet 3 */
 
 .projet3 > .imagesProjTrois img {
-    width: 50%; /* Chaque image prend 50% de la largeur */
+    width: 30%; /* Chaque image prend 50% de la largeur */
     border-radius: 10px; /* Arrondi les coins de l'image */
     object-fit: cover; /* Remplie l'espace sans déformer l'image */
     transition: transform 0.3s ease; /* Animation pour le zoom au survol */
@@ -226,12 +233,15 @@ article p {
     padding: 20px;
     font-size: 20px;
     border-radius: 10px;
-    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
     width: 90%;
-    background-image: url("fond-bleu.jpg");
     transition: transform 0.3s ease;
     margin-bottom: 25px;
     margin-left: 55px;
+    background: rgba(246, 243, 243, 0.45);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
 }
 
 /* Conteneur pour les images du projet 3 */
@@ -273,7 +283,6 @@ footer {
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
     gap: 15px; /* Espacement entre les éléments */
     color: white;
-    font-family: 'Roboto', sans-serif;
     font-size: 18px;
 }
 
@@ -317,33 +326,63 @@ footer a:last-child {
 /*------------------------------------------------------------*/
 .competences1 {
     display: flex;
-    flex-direction: column;
-    gap: 15px;
-    width: 40%;
-    background-size: cover;
-    background-position: center;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-    justify-content: center;
-    border-radius: 10px;
-    margin-bottom: 20px;
-    margin-left: 55px;
-    background-image: url("fond-bleu.jpg");
-
-}
-.competence {
-    display: flex;
     flex-direction: row;
-    justify-content: space-between;
-    align-items: flex-end;
-    margin: 20px;
-}
-.gauge {
-    height: 10px;
-    transition: width 0.3s ease-in-out;
-    border-radius: 10px;
-    background-color: black;
-    display: flex;
     align-items: center;
-    justify-content: center;
-    padding: 10px;
+    text-align: center;
+    font-size: 20px;
+    border-radius: 10px;
+    width: 88%;
+    justify-content: space-between;
+    gap: 2rem; /* Espacement entre les articles */
+    padding: 2rem;
+    margin-left: 57px;
+    margin-bottom: 30px;
+    background: rgba(246, 243, 243, 0.45);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
 }
+
+.competences1:hover {
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.8);
+    transition: box-shadow 0.3s ease;
+}
+
+article {
+    width: 48%; /* Chaque article prend 48% de la largeur */
+}
+
+.competence {
+    margin-bottom: 1rem;
+}
+
+.progress-bar-container {
+    width: 100%;
+    background-color: #e0e0e0; /* Couleur de fond de la barre de progression */
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 10px; /* Hauteur de la barre */
+    width: 100%;
+    background-color: #ddd;
+}
+
+.fill {
+    height: 100%;
+    background-color: #4caf50; /* Couleur de la progression */
+    text-align: center;
+    color: white;
+    line-height: 10px; /* Centrer le texte verticalement */
+    font-size: 10px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
