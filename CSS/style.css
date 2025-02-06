@@ -96,10 +96,14 @@ article p {
     align-items: center; /* Centre les éléments horizontalement */
     text-align: center; /* Centre le texte */
     padding: 20px; /* Ajoute un espacement intérieur */
-    font-size: 20px; /* Définit la taille de police */
-    border-radius: 10px; /* Arrondi les bords */
-    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3); /* Ajoute une ombre */
+    font-size: 20px; /* Définit la taille de police */ /* Ajoute une ombre */
     width: 43%; /* Définit la largeur à 43% du parent */
+    background: rgba( 246, 243, 243, 0.45 );
+    box-shadow: 0 8px 32px 0 rgba( 31, 38, 135, 0.37 );
+    backdrop-filter: blur( 4px );
+    -webkit-backdrop-filter: blur( 4px );
+    border-radius: 10px;
+    border: 1px solid rgba( 255, 255, 255, 0.18 );
 }
 
 /* Style des images du premier projet */
