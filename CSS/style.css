@@ -40,7 +40,6 @@ nav img {
 
 /* Effet de survol sur les liens */
 nav a:hover {
-    text-decoration: underline; /* Ajoute un soulignement au survol */
     transform: scale(1.1); /* Zoom léger (110%) */
 }
 
@@ -120,7 +119,7 @@ article p {
 }
 
 .projet1 img:hover {
-    transform: scale(1.03);
+    transform: scale(1.01);
 }
 
 .projet1 img {
@@ -206,7 +205,7 @@ article p {
 /* Style des images du projet 3 */
 
 .projet3 > .imagesProjTrois img {
-    width: 30%; /* Chaque image prend 50% de la largeur */
+    width: 20%; /* Chaque image prend 50% de la largeur */
     border-radius: 10px; /* Arrondi les coins de l'image */
     object-fit: cover; /* Remplie l'espace sans déformer l'image */
     transition: transform 0.3s ease; /* Animation pour le zoom au survol */
