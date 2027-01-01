@@ -32,13 +32,37 @@ const BADGES = [
 
 const EXPERIENCES = [
   {
-    periode: "Depuis septembre 2026",
-    type: "Alternance · BUT 3 IAMSI",
+    periode: "Septembre 2026 — aujourd’hui",
+    type: "Alternance",
     titre: "Analyste-développeur",
     organisme: "Armonie",
     resume: "Je développe des modules de PGI et participe aux échanges autour des nouvelles fonctionnalités et des retours utilisateurs. Les noms des clients et les informations internes restent confidentiels.",
     details: "Je contribue à faire évoluer une application historique vers Symfony, en conservant les formats de données issus de l’AS/400 et les règles métier. Je participe aussi à l’administration de bases de données et au développement de tests end-to-end et d’API.",
+    lieu: "Montpellier · Sur site",
+    contrat: "Contrat en alternance",
     tags: ["PHP", "Symfony", "JavaScript", "Twig", "SQL", "Tests E2E", "GitLab", "Jira"]
+  },
+  {
+    periode: "Avril 2026 — juillet 2026",
+    type: "Stage",
+    titre: "Stagiaire en développement Web",
+    organisme: "Triotech",
+    resume: "Stage de quatre mois consacré à l’apprentissage de Symfony, Vue.js et JavaScript, ainsi qu’à l’intégration d’API et à l’utilisation de frameworks CSS comme Bootstrap.",
+    details: "Découverte des requêtes API et de leur utilisation, avec Twig et PhpStorm dans l’environnement de développement.",
+    lieu: "Montpellier, Occitanie · Sur site",
+    contrat: "Stage · 4 mois",
+    tags: ["Symfony", "Vue.js", "JavaScript", "API", "Twig", "Bootstrap", "PhpStorm"]
+  },
+  {
+    periode: "Novembre 2025 — mars 2026",
+    type: "CDD à temps partiel",
+    titre: "Étudiant tuteur",
+    organisme: "IUT Montpellier-Sète",
+    resume: "Accompagnement d’étudiants dans le cadre d’une activité de tutorat.",
+    details: "Expérience mobilisant le tutorat et la communication technique.",
+    lieu: "Montpellier, Occitanie · Sur site",
+    contrat: "CDD à temps partiel · 5 mois",
+    tags: ["Tutorat", "Communication technique"]
   }
 ];
 

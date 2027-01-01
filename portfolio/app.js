@@ -49,17 +49,18 @@
   `).join("");
 
   $("#experiences").innerHTML = EXPERIENCES.map(experience => `
-    <article class="item experience">
+    <article class="item experience reveal">
       <p class="num">${esc(experience.periode)} · ${esc(experience.type)}</p>
       <h3>${esc(experience.titre)} <em>${esc(experience.organisme)}</em></h3>
+      <p class="experience-meta">${esc(experience.contrat || experience.type)}${experience.lieu ? ` · ${esc(experience.lieu)}` : ""}</p>
       <p>${esc(experience.resume)}</p>
-      <p class="mute">${esc(experience.details)}</p>
+      ${experience.details ? `<p class="mute">${esc(experience.details)}</p>` : ""}
       <div class="chips">${experience.tags.map(tag => `<span class="chip">${esc(tag)}</span>`).join("")}</div>
     </article>
   `).join("");
 
   $("#cartes").innerHTML = PROJETS.map((projet, index) => `
-    <article class="item carte">
+    <article class="item carte reveal" data-category="${projet.type.toLowerCase().includes("personnel") ? "personnel" : "collectif"}">
       ${projet.images && projet.images.length ? `
         <div class="project-images" style="--image-count:${projet.images.length}">
           ${projet.images.map(image => `
@@ -75,6 +76,25 @@
       ${projet.liens.map(item => lien(item.url, item.label)).join("")}
     </article>
   `).join("");
+
+  $("#project-filters").innerHTML = [
+    ["all", "Tous les projets"],
+    ["personnel", "Personnel"],
+    ["collectif", "Universitaire & collectif"]
+  ].map(([filter, label], index) => `
+    <button class="filter-button" type="button" data-filter="${filter}" aria-pressed="${index === 0}">
+      ${label}
+    </button>
+  `).join("");
+
+  const projectFilters = [...document.querySelectorAll(".filter-button")];
+  projectFilters.forEach(button => button.addEventListener("click", () => {
+    const filter = button.dataset.filter;
+    projectFilters.forEach(filterButton => filterButton.setAttribute("aria-pressed", String(filterButton === button)));
+    document.querySelectorAll(".carte").forEach(card => {
+      card.hidden = filter !== "all" && card.dataset.category !== filter;
+    });
+  }));
 
   $("#rugby-parcours").innerHTML = RUGBY.map(etape => `
     <article class="item rugby-step">
@@ -113,4 +133,32 @@
       element.classList.toggle("dim", !deselection && element.dataset.k !== competence);
     });
   }));
+
+  const motionReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const revealItems = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window && !motionReduced) {
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    revealItems.forEach(item => observer.observe(item));
+  } else {
+    revealItems.forEach(item => item.classList.add("is-visible"));
+  }
+
+  const progress = $(".match-progress span");
+  let progressFrame = false;
+  window.addEventListener("scroll", () => {
+    if (progressFrame) return;
+    progressFrame = true;
+    window.requestAnimationFrame(() => {
+      const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+      progress.style.width = `${scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0}%`;
+      progressFrame = false;
+    });
+  }, { passive: true });
 })();
