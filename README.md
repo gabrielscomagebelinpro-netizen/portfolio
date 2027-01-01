@@ -1,6 +1,6 @@
 # Portfolio de Gabriel Scoma-Gébelin
 
-Portfolio statique en français, avec un univers graphique inspiré du rugby. Le site présente le parcours informatique, l’alternance, les projets, le rugby et la chasse, ainsi qu’une page dédiée au portfolio d’apprentissage du BUT Informatique IAMSI.
+Portfolio statique en français centré sur le BUT Informatique, parcours IAMSI, à l’IUT de Montpellier-Sète : formation, projets, compétences et expériences professionnelles. Le profil présente aussi, de façon secondaire, les engagements sportifs et les centres d’intérêt, ainsi qu’une page dédiée au portfolio d’apprentissage IAMSI.
 
 ## Structure
 

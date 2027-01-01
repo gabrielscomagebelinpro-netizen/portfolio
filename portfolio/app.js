@@ -59,7 +59,10 @@
     </article>
   `).join("");
 
-  $("#cartes").innerHTML = PROJETS.map((projet, index) => `
+  const projetsOrdonnes = [...PROJETS].sort((a, b) =>
+    Number(a.type.includes("Projet personnel")) - Number(b.type.includes("Projet personnel"))
+  );
+  $("#cartes").innerHTML = projetsOrdonnes.map((projet, index) => `
     <article class="item carte reveal" data-category="${projet.type.toLowerCase().includes("personnel") ? "personnel" : "collectif"}">
       ${projet.images && projet.images.length ? `
         <div class="project-images" style="--image-count:${projet.images.length}">
@@ -122,7 +125,7 @@
   `).join("");
 
   document.querySelectorAll(
-    "section > .section-heading, .rugby-heading, .rugby-origin, .about-aside, .about-copy > p, .values-strip, .nature-card, .contact-banner"
+    "section > .section-heading, .formation-card, .about-aside, .about-copy > p, .interest-card, .contact-banner"
   ).forEach(element => element.classList.add("reveal"));
 
   const boutons = [...document.querySelectorAll("#grille th button")];

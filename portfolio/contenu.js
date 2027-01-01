@@ -1,7 +1,7 @@
 const A_PROPOS = [
-  "Je termine un BUT Informatique, parcours IAMSI, à l’IUT de Montpellier-Sète, en parallèle d’une Licence 3 Management Technologies et Sciences suivie en e-learning à l’IAE Montpellier. Depuis septembre 2026, je suis apprenti analyste-développeur chez Armonie.",
-  "Le rugby m’accompagne depuis l’enfance : rugby à XV, sélection départementale à 7, rugby universitaire puis rugby à 5. J’y retrouve le respect, la convivialité, la cohésion, l’engagement, la résilience et l’amitié. La chasse est aussi une passion ; elle nourrit mon lien à la nature, le sens des responsabilités et le goût de la transmission.",
-  "Après le BUT et la licence, je souhaite poursuivre en Master Consulting et Management des Systèmes d’Information à l’IAE Montpellier. J’aimerais m’orienter vers les métiers où l’informatique rencontre l’humain : relation client, gestion de projet et management d’équipes. Mon intérêt pour la chasse ouvre aussi une autre voie possible : préparer le concours de l’Office français de la biodiversité."
+  "Je construis mon parcours autour de l’informatique, du développement d’applications et des systèmes d’information. Les projets universitaires me permettent de mettre en pratique les notions du BUT, du modèle de données jusqu’à l’interface et aux échanges avec les utilisateurs.",
+  "En alternance, je découvre le développement dans un environnement professionnel : comprendre l’existant, prendre en compte les besoins, faire évoluer des modules et vérifier leur comportement. J’aime particulièrement relier les choix techniques à l’usage concret d’une application.",
+  "Après le BUT et la licence, je souhaite poursuivre en Master Consulting et Management des Systèmes d’Information à l’IAE Montpellier. Je m’intéresse aux métiers qui associent informatique, relation client, gestion de projet et accompagnement des équipes."
 ];
 
 const BADGES = [
