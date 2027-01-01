@@ -194,7 +194,7 @@ const RUGBY = [
   { periode: "2010–2019", format: "Rugby à XV", club: "Rugby Moulin à Vent Perpignan (RMVP)", detail: "Le club de mes débuts, où j’ai joué de l’enfance jusqu’aux premières années de compétition.", racinesCatalanes: true },
   { periode: "2020", format: "Rugby à XV · Régionale 1", club: "RAS Grand Perpignan", detail: "Une saison à poursuivre mon parcours en rugby à XV.", racinesCatalanes: true },
   { periode: "2021–2022", format: "Rugby à XV · Régionale 1 et 2", club: "Union sportive thuirinoise (UST)", detail: "Deux saisons avec des postes d’ailier, de centre ou de troisième ligne selon ma forme du moment.", racinesCatalanes: true },
-  { periode: "2023", format: "Rugby à 7 · sélection départementale", club: "Seven ATS", detail: "Sélection parmi les quinze meilleurs joueurs amateurs du département.", racinesCatalanes: true },
+  { periode: "2023", format: "Rugby à 7 · sélection départementale", club: "Seven Gats", detail: "Sélection parmi les quinze meilleurs joueurs amateurs du département.", racinesCatalanes: true },
   { periode: "2023–2024", format: "Rugby à XV · Régionale 1", club: "Céret Sportif (CS)", detail: "Deux saisons consacrées à la pratique du rugby à 7, tout en évoluant à l’aile, au centre et en troisième ligne.", racinesCatalanes: true },
   { periode: "Depuis 2025", format: "Rugby universitaire", club: "Université de Montpellier", detail: "Je poursuis le rugby en équipe universitaire depuis mon arrivée à Montpellier." },
   { periode: "Depuis 2026", format: "Rugby à 5 · mixte · amateur", club: "Les Vélociraptouch", detail: "Je joue dans l’association de touch rugby dont j’ai aussi développé le site." }
