@@ -1,20 +1,30 @@
-# MonPortfolio
+# Portfolio de Gabriel Scoma-Gébelin
 
-Bienvenue sur mon portfolio ! Ce projet regroupe mes réalisations en développement web, ma participation à des événements de programmation, ainsi que mes compétences et résultats académiques en BUT Informatique.  
+Portfolio statique en français, avec un univers graphique inspiré du rugby. Le site présente le parcours informatique, l’alternance, les projets, le rugby et la chasse, ainsi qu’une page dédiée au portfolio d’apprentissage du BUT Informatique IAMSI.
 
-## 🌐 Projets Web (SAE)  
-J'ai développé plusieurs sites web dans le cadre des Situations d'Apprentissage et d'Évaluation (SAE). Chaque projet illustre mes compétences en développement front-end et back-end, en respectant les principes du responsive design et de l'accessibilité.  
+## Structure
 
-## 🎮 Participation à la Codde Game Jam  
-J'ai eu l'opportunité de participer à la Codde Game Jam, un événement où j'ai travaillé en équipe pour concevoir un jeu en un temps limité. Cette expérience m'a permis de renforcer mes compétences en algorithmie, en gestion de projet et en travail collaboratif.  
+- `index.html` redirige vers le portfolio.
+- `portfolio/index.html` contient la page d’accueil.
+- `portfolio/portfolio-apprentissage.html` présente les apprentissages critiques et leurs preuves.
+- `portfolio/contenu.js` centralise les textes, projets, expériences, outils et traces.
+- `portfolio/commun.js` regroupe les fonctions de rendu partagées.
+- `portfolio/style.css` contient le thème et les règles responsive.
+- `CSS/` conserve les images du portfolio historique et les illustrations des projets.
+- `.github/workflows/deploy-pages.yml` publie le site sur GitHub Pages à chaque push sur `main`.
 
-## 💻 Compétences Techniques  
-- **Langages de programmation** : Java, Python, C, PHP. 
-- **Développement Web** : HTML, CSS, JavaScript (+ Vue.js)  
-- **Base de données** : SQL --> Oracle.
-- **Outils & Environnements** : Git, Linux.  
+## Mise en ligne sur GitHub Pages
 
-## 📊 Résultats du Semestre 1 (BUT Informatique)  
-Mes résultats du premier semestre reflètant mon engagement et mes compétences dans les différentes matières du BUT Informatique.
+Créer le dépôt `gabrielscomagebelinpro-netizen/portfolio`, puis ouvrir ses paramètres **Pages** et sélectionner **GitHub Actions** comme source de déploiement. Après avoir poussé les fichiers sur `main`, suivre l’exécution du workflow **Deploy portfolio to GitHub Pages** dans l’onglet **Actions**. L’adresse attendue est `https://gabrielscomagebelinpro-netizen.github.io/portfolio/`.
 
-Et pleins d'autres choses !
+## Tester en local
+
+Depuis la racine du dépôt :
+
+```sh
+python3 -m http.server 8000
+```
+
+Ouvrir ensuite `http://localhost:8000/`. Pour tester directement la page d’apprentissage, ouvrir `http://localhost:8000/portfolio/portfolio-apprentissage.html`.
+
+Le site ne nécessite ni installation de dépendances ni étape de compilation. La mise en ligne GitHub Pages doit publier la racine du dépôt.
