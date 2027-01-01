@@ -38,7 +38,7 @@ const EXPERIENCES = [
     organisme: "Armonie",
     resume: "Je développe des modules de PGI et participe aux échanges autour des nouvelles fonctionnalités et des retours utilisateurs. Les noms des clients et les informations internes restent confidentiels.",
     details: "Je contribue à faire évoluer une application historique vers Symfony, en conservant les formats de données issus de l’AS/400 et les règles métier. Je participe aussi à l’administration de bases de données et au développement de tests end-to-end et d’API.",
-    lieu: "Montpellier · Sur site",
+    lieu: "Montpellier, Occitanie, France · Sur site",
     contrat: "Contrat en alternance",
     tags: ["PHP", "Symfony", "JavaScript", "Twig", "SQL", "Tests E2E", "GitLab", "Jira"]
   },
@@ -49,7 +49,7 @@ const EXPERIENCES = [
     organisme: "Triotech",
     resume: "Stage de quatre mois consacré à l’apprentissage de Symfony, Vue.js et JavaScript, ainsi qu’à l’intégration d’API et à l’utilisation de frameworks CSS comme Bootstrap.",
     details: "Découverte des requêtes API et de leur utilisation, avec Twig et PhpStorm dans l’environnement de développement.",
-    lieu: "Montpellier, Occitanie · Sur site",
+    lieu: "Montpellier, Occitanie, France · Sur site",
     contrat: "Stage · 4 mois",
     tags: ["Symfony", "Vue.js", "JavaScript", "API", "Twig", "Bootstrap", "PhpStorm"]
   },
@@ -60,7 +60,7 @@ const EXPERIENCES = [
     organisme: "IUT Montpellier-Sète",
     resume: "Accompagnement d’étudiants dans le cadre d’une activité de tutorat.",
     details: "Expérience mobilisant le tutorat et la communication technique.",
-    lieu: "Montpellier, Occitanie · Sur site",
+    lieu: "Montpellier, Occitanie, France · Sur site",
     contrat: "CDD à temps partiel · 5 mois",
     tags: ["Tutorat", "Communication technique"]
   }
