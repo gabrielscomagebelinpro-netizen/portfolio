@@ -41,7 +41,7 @@
     .join("");
 
   $("#badges").innerHTML = BADGES.map((badge, index) => `
-    <article class="item badge">
+    <article class="item badge reveal">
       <p class="num">0${index + 1} · ${esc(badge.date)}</p>
       <h3>${esc(badge.titre)}</h3>
       <p class="mute">${esc(badge.organisme)}${badge.detail ? ` · ${esc(badge.detail)}` : ""}</p>
@@ -97,10 +97,11 @@
   }));
 
   $("#rugby-parcours").innerHTML = RUGBY.map(etape => `
-    <article class="item rugby-step">
+    <article class="item rugby-step reveal${etape.racinesCatalanes ? " rugby-step-catalan" : ""}">
       <p class="num">${esc(etape.periode)} · ${esc(etape.format)}</p>
       <h3>${esc(etape.club)}</h3>
       <p>${esc(etape.detail)}</p>
+      ${etape.racinesCatalanes ? '<span class="territory-tag">PAYS CATALAN</span>' : ""}
     </article>
   `).join("");
 
@@ -117,8 +118,12 @@
     ["LinkedIn", CONTACT.linkedinLabel, CONTACT.linkedin],
     ["GitHub", CONTACT.githubLabel, CONTACT.github]
   ].map(([label, text, url]) => `
-    <a class="item contactc" href="${esc(url)}"><b>${esc(label)}</b>${esc(text)} ↗</a>
+    <a class="item contactc" href="${esc(url)}"><b>${esc(label)}</b>${esc(text)}</a>
   `).join("");
+
+  document.querySelectorAll(
+    "section > .section-heading, .rugby-heading, .rugby-origin, .about-aside, .about-copy > p, .values-strip, .nature-card, .contact-banner"
+  ).forEach(element => element.classList.add("reveal"));
 
   const boutons = [...document.querySelectorAll("#grille th button")];
   boutons.forEach(button => button.addEventListener("click", () => {

@@ -76,8 +76,8 @@ const PROJETS = [
     role: "Un projet de bout en bout, aujourd’hui utilisé en production par l’association.",
     tags: ["Symfony", "PHP", "Twig", "Doctrine", "Gestion de projet"],
     liens: [
-      { url: "https://velociraptouch.fr/", label: "Visiter le site ↗" },
-      { url: "https://github.com/gabrielscomagebelinpro-netizen/velociraptouch", label: "Voir le dépôt GitHub ↗" }
+      { url: "https://velociraptouch.fr/", label: "Visiter le site" },
+      { url: "https://github.com/gabrielscomagebelinpro-netizen/velociraptouch", label: "Voir le dépôt GitHub" }
     ]
   },
   {
@@ -99,8 +99,8 @@ const PROJETS = [
     role: "J’ai contribué à l’architecture et aux vues, aux formulaires CRUD, aux commandes Symfony, aux traductions et aux subscribers. Le projet m’a appris à organiser les responsabilités entre contrôleurs, services et interfaces.",
     tags: ["PHP", "Symfony", "Twig", "Doctrine", "Formulaires", "API", "Traduction"],
     liens: [
-      { url: "https://webinfo.iutmontp.univ-montp2.fr/~terretteh/g4-annuaire-scoma/public/", label: "Voir l’application ↗" },
-      { url: "https://gitlabinfo.iutmontp.univ-montp2.fr/scomag/g4-annuaire-scoma", label: "Voir le dépôt GitLab ↗" }
+      { url: "https://webinfo.iutmontp.univ-montp2.fr/~terretteh/g4-annuaire-scoma/public/", label: "Voir l’application" },
+      { url: "https://gitlabinfo.iutmontp.univ-montp2.fr/scomag/g4-annuaire-scoma", label: "Voir le dépôt GitLab" }
     ]
   },
   {
@@ -112,7 +112,7 @@ const PROJETS = [
     role: "Le projet m’a permis de suivre le cheminement d’une action utilisateur entre l’interface, les échanges AJAX et l’enregistrement des données.",
     tags: ["JavaScript", "AJAX", "PHP", "SQL", "HTML", "CSS"],
     liens: [
-      { url: "https://gitlabinfo.iutmontp.univ-montp2.fr/r4.01-developpementweb/etu/scomag/ProjetCineclub/-/tree/main?ref_type=heads", label: "Voir le dépôt GitLab ↗" }
+      { url: "https://gitlabinfo.iutmontp.univ-montp2.fr/r4.01-developpementweb/etu/scomag/ProjetCineclub/-/tree/main?ref_type=heads", label: "Voir le dépôt GitLab" }
     ]
   },
   {
@@ -129,7 +129,7 @@ const PROJETS = [
       { src: "../CSS/Jeucgj.png", alt: "Capture du jeu réalisé pendant la Code Game Jam" }
     ],
     liens: [
-      { url: "https://cgj.bpaul.fr/", label: "Découvrir la Code Game Jam ↗" }
+      { url: "https://cgj.bpaul.fr/", label: "Découvrir la Code Game Jam" }
     ]
   },
   {
@@ -140,7 +140,7 @@ const PROJETS = [
     resume: "J’ai participé à la Nuit de l’Info 2025 à l’IUT de Montpellier-Sète / Polytech Montpellier. L’édition invitait les équipes à réfléchir à la place du numérique dans l’éducation, à l’autonomie vis-à-vis des grandes plateformes et à la sobriété numérique.",
     tags: ["Événement étudiant", "Travail d’équipe", "Numérique responsable"],
     liens: [
-      { url: "https://www.nuitdelinfo.com/archives/2025", label: "Voir l’édition 2025 ↗" }
+      { url: "https://www.nuitdelinfo.com/archives/2025", label: "Voir l’édition 2025" }
     ]
   },
   {
@@ -157,7 +157,7 @@ const PROJETS = [
       { src: "../CSS/4213.png", alt: "Extrait de la stratégie de l’ordinateur" }
     ],
     liens: [
-      { url: "https://gitlabinfo.iutmontp.univ-montp2.fr/devinitiatique/etu/scomag-lorenzoe/sae-421-livrable-3-extensions", label: "Voir le dépôt GitLab ↗" }
+      { url: "https://gitlabinfo.iutmontp.univ-montp2.fr/devinitiatique/etu/scomag-lorenzoe/sae-421-livrable-3-extensions", label: "Voir le dépôt GitLab" }
     ]
   },
   {
@@ -171,7 +171,7 @@ const PROJETS = [
       { src: "../CSS/photoSiteSAE1.05.png", alt: "Capture du site de présentation de l’escape game pirate" }
     ],
     liens: [
-      { url: "https://webinfo.iutmontp.univ-montp2.fr/~elslandera/SAE-1.05/index.html", label: "Voir le site ↗" }
+      { url: "https://webinfo.iutmontp.univ-montp2.fr/~elslandera/SAE-1.05/index.html", label: "Voir le site" }
     ]
   },
   {
@@ -185,17 +185,17 @@ const PROJETS = [
       { src: "../CSS/formulaireRespDesinProj2.png", alt: "Capture du site consacré aux controverses de l’IA" }
     ],
     liens: [
-      { url: "https://webinfo.iutmontp.univ-montp2.fr/~elslandera/SAE-1.06/index.html", label: "Voir le site ↗" }
+      { url: "https://webinfo.iutmontp.univ-montp2.fr/~elslandera/SAE-1.06/index.html", label: "Voir le site" }
     ]
   }
 ];
 
 const RUGBY = [
-  { periode: "2010–2019", format: "Rugby à XV", club: "Rugby Moulin à Vent Perpignan (RMVP)", detail: "Le club de mes débuts, où j’ai joué de l’enfance jusqu’aux premières années de compétition." },
-  { periode: "2020", format: "Rugby à XV · Régionale 1", club: "RAS Grand Perpignan", detail: "Une saison à poursuivre mon parcours en rugby à XV." },
-  { periode: "2021–2022", format: "Rugby à XV · Régionale 1 et 2", club: "Union sportive thuirinoise (UST)", detail: "Deux saisons avec des postes d’ailier, de centre ou de troisième ligne selon ma forme du moment." },
-  { periode: "2023", format: "Rugby à 7 · sélection départementale", club: "Seven ATS", detail: "Sélection parmi les quinze meilleurs joueurs amateurs du département." },
-  { periode: "2023–2024", format: "Rugby à XV · Régionale 1", club: "Céret Sportif (CS)", detail: "Deux saisons consacrées à la pratique du rugby à 7, tout en évoluant à l’aile, au centre et en troisième ligne." },
+  { periode: "2010–2019", format: "Rugby à XV", club: "Rugby Moulin à Vent Perpignan (RMVP)", detail: "Le club de mes débuts, où j’ai joué de l’enfance jusqu’aux premières années de compétition.", racinesCatalanes: true },
+  { periode: "2020", format: "Rugby à XV · Régionale 1", club: "RAS Grand Perpignan", detail: "Une saison à poursuivre mon parcours en rugby à XV.", racinesCatalanes: true },
+  { periode: "2021–2022", format: "Rugby à XV · Régionale 1 et 2", club: "Union sportive thuirinoise (UST)", detail: "Deux saisons avec des postes d’ailier, de centre ou de troisième ligne selon ma forme du moment.", racinesCatalanes: true },
+  { periode: "2023", format: "Rugby à 7 · sélection départementale", club: "Seven ATS", detail: "Sélection parmi les quinze meilleurs joueurs amateurs du département.", racinesCatalanes: true },
+  { periode: "2023–2024", format: "Rugby à XV · Régionale 1", club: "Céret Sportif (CS)", detail: "Deux saisons consacrées à la pratique du rugby à 7, tout en évoluant à l’aile, au centre et en troisième ligne.", racinesCatalanes: true },
   { periode: "Depuis 2025", format: "Rugby universitaire", club: "Université de Montpellier", detail: "Je poursuis le rugby en équipe universitaire depuis mon arrivée à Montpellier." },
   { periode: "Depuis 2026", format: "Rugby à 5 · mixte · amateur", club: "Les Vélociraptouch", detail: "Je joue dans l’association de touch rugby dont j’ai aussi développé le site." }
 ];

@@ -66,7 +66,7 @@
         <p>${afficherStatut(preuve)}</p>
         <p><b>Activité :</b> ${esc(preuve.activite)}</p>
         <p><b>Analyse :</b> ${esc(preuve.argument)}</p>
-        ${preuve.trace ? lien(preuve.trace, "Consulter une trace ↗") : ""}
+        ${preuve.trace ? lien(preuve.trace, "Consulter une trace") : ""}
       </article>
     `;
   }
