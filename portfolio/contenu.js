@@ -32,9 +32,9 @@ const BADGES = [
 
 const EXPERIENCES = [
   {
-    periode: "Septembre 2026 — aujourd’hui",
+    periode: "Sept. 2026 — aujourd’hui · 5 mois",
     type: "Alternance",
-    titre: "Analyste-développeur",
+    titre: "Analyste développeur",
     organisme: "Armonie",
     resume: "Je développe des modules de PGI et participe aux échanges autour des nouvelles fonctionnalités et des retours utilisateurs. Les noms des clients et les informations internes restent confidentiels.",
     details: "Je contribue à faire évoluer une application historique vers Symfony, en conservant les formats de données issus de l’AS/400 et les règles métier. Je participe aussi à l’administration de bases de données et au développement de tests end-to-end et d’API.",
@@ -43,7 +43,7 @@ const EXPERIENCES = [
     tags: ["PHP", "Symfony", "JavaScript", "Twig", "SQL", "Tests E2E", "GitLab", "Jira"]
   },
   {
-    periode: "Avril 2026 — juillet 2026",
+    periode: "Avr. 2026 — juil. 2026 · 4 mois",
     type: "Stage",
     titre: "Stagiaire en développement Web",
     organisme: "Triotech",
@@ -54,7 +54,7 @@ const EXPERIENCES = [
     tags: ["Symfony", "Vue.js", "JavaScript", "API", "Twig", "Bootstrap", "PhpStorm"]
   },
   {
-    periode: "Novembre 2025 — mars 2026",
+    periode: "Nov. 2025 — mars 2026 · 5 mois",
     type: "CDD à temps partiel",
     titre: "Étudiant tuteur",
     organisme: "IUT Montpellier-Sète",
