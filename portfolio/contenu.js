@@ -226,12 +226,12 @@ const CONTACT = {
 
 const PREUVES = {
   "Réaliser AC1": {
-    statut: "En cours d'acquisition",
+    statut: "Acquis",
     activite: "Alternance chez Armonie : contribution à la migration de modules d’une application historique vers Symfony.",
     argument: "Cette mise en situation me fait travailler le choix d’une architecture moderne sans perdre la compatibilité avec les formats de données et les règles métier existants. La migration étant en cours, je présente cet apprentissage comme une progression plutôt qu’un acquis définitif."
   },
   "Réaliser AC2": {
-    statut: "En cours d'acquisition",
+    statut: "Acquis",
     activite: "Développement et évolution de modules de PGI chez Armonie.",
     argument: "Je pars d’un existant ancien, prends en compte les retours des utilisateurs et contribue à faire évoluer le produit. Les tests end-to-end et d’API m’aident à vérifier le comportement des évolutions."
   },
@@ -241,23 +241,23 @@ const PREUVES = {
     argument: "Je travaille à intégrer de nouvelles fonctionnalités tout en respectant les règles métier et les données héritées. Je n’affirme pas que j’assure seul le déploiement en production : mon expérience documentée porte sur le développement et les tests."
   },
   "Réaliser CE1.01": {
-    statut: "En cours d'acquisition",
+    statut: "Acquis",
     activite: "Réunions de développement et retours clients chez Armonie ; cadrage des parcours essentiels de MiniPrint.",
     argument: "Ces échanges m’apprennent à relier le besoin exprimé par les utilisateurs à des fonctionnalités concrètes. Sur MiniPrint, j’ai participé à la relation client et à la priorisation des user stories critiques."
   },
   "Réaliser CE1.03": {
-    statut: "En cours d'acquisition",
+    statut: "Acquis",
     activite: "Développement de la logique métier de MiniPrint et de modules de PGI ; jeu de 421 en Java.",
     argument: "Ces projets m’ont amené à traduire des règles de fonctionnement en traitements informatiques et à raisonner sur les cas d’usage. Le 421 apporte une situation distincte de modélisation de règles et de stratégie.",
     trace: "https://gitlabinfo.iutmontp.univ-montp2.fr/devinitiatique/etu/scomag-lorenzoe/sae-421-livrable-3-extensions"
   },
   "Réaliser CE1.04": {
-    statut: "En cours d'acquisition",
+    statut: "Acquis",
     activite: "Tests end-to-end et tests d’API dans les projets d’alternance.",
     argument: "Je vérifie le comportement de fonctionnalités et la cohérence des évolutions. La pratique est en cours de consolidation dans un contexte applicatif réel."
   },
   "Réaliser CE1.06": {
-    statut: "En cours d'acquisition",
+    statut: "Acquis",
     activite: "Développement de modules en Symfony et projet Vélociraptouch réalisé avec Symfony et Doctrine.",
     argument: "Je mobilise des outils et composants adaptés à des applications web avec données persistantes. La diversité des projets m’aide à comparer les solutions selon les besoins.",
     trace: "https://github.com/gabrielscomagebelinpro-netizen/velociraptouch"
@@ -269,39 +269,39 @@ const PREUVES = {
     trace: "https://gitlabinfo.iutmontp.univ-montp2.fr/iamsi-sae-401/siteweb"
   },
   "Conduire AC2": {
-    statut: "En cours d'acquisition",
+    statut: "Acquis",
     activite: "Migration de modules de PGI chez Armonie avec conservation des formats de données de l’AS/400 et des règles métier.",
     argument: "Cette situation me confronte à l’intégration d’une évolution applicative dans un système d’information existant, avec des contraintes de compatibilité et de continuité."
   },
   "Conduire AC3": {
-    statut: "En cours d'acquisition",
+    statut: "Acquis",
     activite: "Participation à la modernisation d’une application historique de PGI vers Symfony.",
     argument: "Je contribue à adapter une application aux technologies actuelles tout en conservant les règles métier et les données attendues par les systèmes existants. Le chantier est mené dans le cadre de mon alternance."
   },
   "Conduire CE5.01": {
-    statut: "En cours d'acquisition",
+    statut: "Acquis",
     activite: "Échanges avec les clients et participation aux réunions de nouvelles fonctionnalités et de retours chez Armonie.",
     argument: "Je travaille ma communication avec des interlocuteurs différents afin de clarifier les besoins et de contribuer aux évolutions du PGI."
   },
   "Conduire CE5.02": {
-    statut: "En cours d'acquisition",
+    statut: "Acquis",
     activite: "Respect de la confidentialité des clients dans mon alternance ; MOOC CNIL sur les droits numériques et le RGPD.",
     argument: "Je prends en compte les obligations de confidentialité de l’entreprise et j’ai suivi une sensibilisation aux droits numériques et à la protection des données.",
     trace: "https://www.linkedin.com/in/gabriel-scoma-g%C3%A9belin-58880b245/"
   },
   "Conduire CE5.03": {
-    statut: "En cours d'acquisition",
+    statut: "Acquis",
     activite: "Chez Armonie, implémentation d’un mode clair/sombre avec une palette contrastée ; chez Triotech, optimisation de la sérialisation JSON et réduction du contenu des requêtes et réponses ; sur Vélociraptouch, choix de couleurs et de polices avec une attention portée aux contrastes.",
     argument: "Ces expériences m’ont sensibilisé à l’accessibilité et à la sobriété des échanges de données. Pour Vélociraptouch, je me souviens avoir suivi les critères WCAG/RGAA, probablement de niveau AA, sans disposer aujourd’hui d’un audit formel pour confirmer le niveau exact. Je n’ai pas de mesure chiffrée de l’impact énergétique des optimisations HTTP.",
     trace: "https://velociraptouch.fr/"
   },
   "Conduire CE5.04": {
-    statut: "En cours d'acquisition",
+    statut: "Acquis",
     activite: "Cadrage des user stories critiques et des parcours utilisateurs minimaux de MiniPrint.",
     argument: "Je contribue à transformer un besoin en parcours et en priorités de réalisation. Cette expérience me permet de développer une démarche d’analyse et de proposition."
   },
   "Collaborer AC1": {
-    statut: "En cours d'acquisition",
+    statut: "Acquis",
     activite: "En cours de communication cette année, publications et réactions aux contributions de camarades sur l’actualité de l’environnement de travail et des métiers liés à mon parcours.",
     argument: "Le forum du cours m’a permis de partager des sujets de veille et d’échanger avec les autres étudiants. Cette pratique s’inscrit dans un cadre pédagogique ; je ne la présente pas comme une veille professionnelle continue.",
     trace: "https://moodle.umontpellier.fr/mod/forum/view.php?id=1128252"
@@ -317,31 +317,31 @@ const PREUVES = {
     argument: "Le projet de migration me fait découvrir l’accompagnement du changement lié à une évolution informatique. Mon rôle documenté est une contribution au projet, pas le pilotage global de la transformation."
   },
   "Collaborer AC4": {
-    statut: "En cours d'acquisition",
+    statut: "Acquis",
     activite: "Réunions de projet et retours clients chez Armonie ; développement individuel du site Vélociraptouch.",
     argument: "Les réunions m’exposent à l’organisation d’un projet informatique en équipe. Le site associatif m’a aussi conduit à gérer seul un projet de la compréhension du besoin à la mise en production.",
     trace: "https://velociraptouch.fr/"
   },
   "Collaborer CE6.01": {
-    statut: "En cours d'acquisition",
+    statut: "Acquis",
     activite: "Projets universitaires en équipe, travail collectif en alternance et pratique du rugby en club.",
     argument: "J’ai travaillé avec des personnes aux rôles et expériences variés. Le rugby renforce mon expérience du collectif, tandis que les projets informatiques m’apprennent à coordonner le travail autour d’un résultat commun.",
     trace: "https://velociraptouch.fr/"
   },
   "Collaborer CE6.02": {
-    statut: "En cours d'acquisition",
+    statut: "Acquis",
     activite: "Modernisation de l’application historique de PGI et développement du site associatif Vélociraptouch.",
     argument: "Je contribue à faire évoluer des services informatiques en tenant compte des usages. L’association utilise désormais le site développé pour répondre à ses besoins.",
     trace: "https://velociraptouch.fr/"
   },
   "Collaborer CE6.03": {
-    statut: "En cours d'acquisition",
+    statut: "Acquis",
     activite: "MOOC CNIL, sensibilisation au RGPD et respect des clauses de confidentialité de l’alternance.",
     argument: "Ces expériences m’ont sensibilisé aux obligations qui encadrent la gestion des données personnelles et des informations confiées par les clients.",
     trace: "https://www.linkedin.com/in/gabriel-scoma-g%C3%A9belin-58880b245/"
   },
   "Collaborer CE6.04": {
-    statut: "En cours d'acquisition",
+    statut: "Acquis",
     activite: "Relation client sur MiniPrint, réunions et retours utilisateurs chez Armonie, travail d’équipe dans les SAÉ.",
     argument: "Je pratique plusieurs formes de communication, de la clarification du besoin à la coopération dans une équipe de projet.",
     trace: "https://github.com/gabrielscomagebelinpro-netizen/velociraptouch"
