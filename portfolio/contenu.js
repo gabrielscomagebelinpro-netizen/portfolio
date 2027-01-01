@@ -263,9 +263,10 @@ const PREUVES = {
     trace: "https://github.com/gabrielscomagebelinpro-netizen/velociraptouch"
   },
   "Conduire AC1": {
-    statut: "À documenter",
-    activite: "Aucune analyse formalisée des impacts économiques, sociétaux ou technologiques n’a été précisée dans les éléments disponibles.",
-    argument: "Les réunions client et le travail sur MiniPrint donnent un contexte pour apprendre à identifier les impacts d’un projet, mais ils ne suffisent pas à prouver que j’ai déjà mesuré et argumenté ces impacts. Une étude de cas ou une trace de projet permettrait de compléter cette preuve."
+    statut: "En cours d'acquisition",
+    activite: "SAÉ Gate K (SAÉ 4.01), menée par une équipe d’environ 20 personnes : gestion de projet et réalisation de l’ensemble de l’UX/UI. J’ai utilisé Trello pour répartir et suivre les tâches. L’équipe a aussi pris en compte la sécurité à long terme, la maintenabilité, la fiabilité, l’intégration continue et le plan de continuité de service.",
+    argument: "Cette SAÉ m’a amené à considérer les contraintes de pérennité d’un service au-delà de son développement immédiat. Ma contribution personnelle portait sur la coordination du projet et l’UX/UI ; je ne m’attribue pas seul les choix techniques collectifs ni la mise en place de l’intégration continue ou du plan de continuité.",
+    trace: "https://gitlabinfo.iutmontp.univ-montp2.fr/iamsi-sae-401/siteweb"
   },
   "Conduire AC2": {
     statut: "En cours d'acquisition",
@@ -289,9 +290,10 @@ const PREUVES = {
     trace: "https://www.linkedin.com/in/gabriel-scoma-g%C3%A9belin-58880b245/"
   },
   "Conduire CE5.03": {
-    statut: "À documenter",
-    activite: "Aucune situation précise de gestion éthique, responsable, durable ou interculturelle n’a été décrite.",
-    argument: "Je ne présente pas cette composante comme acquise sans exemple vérifiable. Une décision de conception, une étude d’impact ou une action de sensibilisation pourrait servir de preuve."
+    statut: "En cours d'acquisition",
+    activite: "Chez Armonie, implémentation d’un mode clair/sombre avec une palette contrastée ; chez Triotech, optimisation de la sérialisation JSON et réduction du contenu des requêtes et réponses ; sur Vélociraptouch, choix de couleurs et de polices avec une attention portée aux contrastes.",
+    argument: "Ces expériences m’ont sensibilisé à l’accessibilité et à la sobriété des échanges de données. Pour Vélociraptouch, je me souviens avoir suivi les critères WCAG/RGAA, probablement de niveau AA, sans disposer aujourd’hui d’un audit formel pour confirmer le niveau exact. Je n’ai pas de mesure chiffrée de l’impact énergétique des optimisations HTTP.",
+    trace: "https://velociraptouch.fr/"
   },
   "Conduire CE5.04": {
     statut: "En cours d'acquisition",
@@ -299,14 +301,15 @@ const PREUVES = {
     argument: "Je contribue à transformer un besoin en parcours et en priorités de réalisation. Cette expérience me permet de développer une démarche d’analyse et de proposition."
   },
   "Collaborer AC1": {
-    statut: "À documenter",
-    activite: "Aucune activité précise de veille numérique organisée et partagée n’a été décrite.",
-    argument: "Les projets et l’alternance offrent un contexte pour suivre les évolutions techniques, mais une veille formalisée et partagée reste à documenter."
+    statut: "En cours d'acquisition",
+    activite: "En cours de communication cette année, publications et réactions aux contributions de camarades sur l’actualité de l’environnement de travail et des métiers liés à mon parcours.",
+    argument: "Le forum du cours m’a permis de partager des sujets de veille et d’échanger avec les autres étudiants. Cette pratique s’inscrit dans un cadre pédagogique ; je ne la présente pas comme une veille professionnelle continue.",
+    trace: "https://moodle.umontpellier.fr/mod/forum/view.php?id=1128252"
   },
   "Collaborer AC2": {
-    statut: "À documenter",
-    activite: "Aucune étude précise des enjeux économiques de l’innovation numérique n’a été décrite.",
-    argument: "Je n’attribue pas d’acquis à cette composante sans exemple d’analyse ou de décision argumentée portant sur ces enjeux."
+    statut: "En cours d'acquisition",
+    activite: "Dans un travail de cours sur l’écologie des serveurs, des bases de données et de l’IA, contribution au choix d’un prompt pour comparer notamment ChatGPT, Claude, Qwen, Gemini et Mistral. Les critères abordés comprenaient les coûts, la consommation électrique et d’eau, la latence, la vitesse d’exécution, l’optimisation et l’impact écologique, avec un équivalent en durée de visionnage de vidéos YouTube.",
+    argument: "Cette activité m’a fait examiner plusieurs enjeux économiques et environnementaux associés aux outils d’IA. J’ai contribué au choix du prompt ; le compte rendu ayant été perdu, je ne peux pas fournir les résultats, un classement des modèles ou une recommandation chiffrée."
   },
   "Collaborer AC3": {
     statut: "En cours d'acquisition",
